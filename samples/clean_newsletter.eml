@@ -3,15 +3,15 @@ From: News <news@company.example>
 To: user@corp.example
 Subject: Monthly update
 MIME-Version: 1.0
-Content-Type: multipart/mixed; boundary="===============8778036381301305840=="
+Content-Type: multipart/mixed; boundary="===============7223555200447044823=="
 
---===============8778036381301305840==
+--===============7223555200447044823==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 Read more at https://company.example/news.
 
---===============8778036381301305840==
+--===============7223555200447044823==
 Content-Type: text/html
 Content-Transfer-Encoding: base64
 Content-Disposition: attachment; filename="news.html"
@@ -20,4 +20,4 @@ MIME-Version: 1.0
 PGh0bWw+PGZvcm0gYWN0aW9uPSJodHRwczovL2NvbXBhbnkuZXhhbXBsZS9zZWFyY2giPjxpbnB1
 dCB0eXBlPSJ0ZXh0IiBuYW1lPSJxIj48L2Zvcm0+PC9odG1sPg==
 
---===============8778036381301305840==--
+--===============7223555200447044823==--

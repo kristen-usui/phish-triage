@@ -59,7 +59,6 @@ rule Device_Code_Phishing_Lure
         $lure2 = "secure document" nocase
         $lure3 = "voicemail" nocase
         $lure4 = "invoice" nocase
-        $lure5 = "expires in" nocase
     condition:
         filesize < 1MB and any of ($link*) and $code and any of ($lure*)
 }

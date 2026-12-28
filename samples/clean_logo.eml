@@ -3,15 +3,15 @@ From: Design <design@company.example>
 To: user@corp.example
 Subject: New logo
 MIME-Version: 1.0
-Content-Type: multipart/mixed; boundary="===============6394818201247069567=="
+Content-Type: multipart/mixed; boundary="===============2478102487167937351=="
 
---===============6394818201247069567==
+--===============2478102487167937351==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 Logo attached.
 
---===============6394818201247069567==
+--===============2478102487167937351==
 Content-Type: image/svg+xml
 Content-Transfer-Encoding: base64
 Content-Disposition: attachment; filename="logo.svg"
@@ -20,4 +20,4 @@ MIME-Version: 1.0
 PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxjaXJjbGUgY3g9IjUiIGN5
 PSI1IiByPSI0Ii8+PC9zdmc+
 
---===============6394818201247069567==--
+--===============2478102487167937351==--
