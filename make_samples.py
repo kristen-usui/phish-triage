@@ -61,7 +61,7 @@ link.download = "harmless.txt";
          attachment=("logo.svg", "svg+xml",
          """<svg xmlns="http://www.w3.org/2000/svg"><circle cx="5" cy="5" r="4"/></svg>"""))
     save("clean_room_setup.eml", "IT <it@corp.example>", "Conference room display setup",
-         "To sign in the room display, go to https://microsoft.com/devicelogin and enter the code on its screen. on its screen. The code expires in 15 minutes.", PASS)
+         "To sign in the room display, go to https://microsoft.com/devicelogin and enter the code on its screen. The code expires in 15 minutes.", PASS)
 
 
 if __name__ == "__main__":
