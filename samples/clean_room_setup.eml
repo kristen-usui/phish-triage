@@ -1,0 +1,10 @@
+Authentication-Results: mx.corp.example; spf=pass; dkim=pass; dmarc=pass
+From: IT <it@corp.example>
+To: user@corp.example
+Subject: Conference room display setup
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+To sign in the room display, go to https://microsoft.com/devicelogin and ente=
+r the code on its screen.

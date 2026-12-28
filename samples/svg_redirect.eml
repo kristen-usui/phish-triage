@@ -1,0 +1,23 @@
+Authentication-Results: mx.corp.example; spf=fail; dkim=none; dmarc=fail
+From: Voice Mail <vm@phone.example>
+To: user@corp.example
+Subject: New message
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1403939251181263604=="
+
+--===============1403939251181263604==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+See attached.
+
+--===============1403939251181263604==
+Content-Type: image/svg+xml
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="message.svg"
+MIME-Version: 1.0
+
+PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxzY3JpcHQ+d2luZG93Lmxv
+Y2F0aW9uPSJodHRwczovL2xhbmRpbmcuZXhhbXBsZS8iOzwvc2NyaXB0Pjwvc3ZnPg==
+
+--===============1403939251181263604==--

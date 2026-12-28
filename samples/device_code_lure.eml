@@ -1,0 +1,11 @@
+Authentication-Results: mx.corp.example; spf=pass; dkim=pass; dmarc=pass
+From: Partner <partner@vendor.example>
+To: user@corp.example
+Subject: Document for review
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Alex shared a document with you.
+Go to https://microsoft.com/devicelogin and enter the code TESTCODE1.
+This code expires in 15 minutes.
